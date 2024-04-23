@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>learn Event Object</title>
+</head>
+<body>
+
+    <p id="xyz">Event Object</p>
+    
+
+     <script>
+
+        const e = document.getElementById("xyz");
+
+        
+
+        const myf = () =>{
+
+             alert("from event object");
+             console.log(event);             // comple info of event
+             console.log(event.target);  //<p id="xyz">Event Object</p> from where it targeted
+             console.log(event.type);       //click
+        }
+
+        e.addEventListener('click' , myf);
+
+     </script>
+</body>
+</html>

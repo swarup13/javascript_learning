@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+     <!-- inline alert -->
+    <p onclick="alert('no one use me as that much')">Simple inline alert()</p>
+    
+ <!-- calling function -->
+  <p onclick="callfunction()">Calling function</p>   
+
+
+  <!-- inline element -->
+
+   <p id="inline_element">Inline Element</p>
+
+
+    <!-- event listener -->
+
+     <p id="eventlist">Event listener</p>
+ <script>
+  
+   function callfunction(){
+
+       alert("it is traditional way so everyone use me !")
+   }
+
+
+   // here we have id so first to access gEBId  or QuerySelector
+
+  
+   const third_way = document.getElementById("inline_element");
+
+
+   // use annonymous function -  function without name
+     third_way.onclick = function(){
+
+         alert("sometime inline element use in that we access from id , class , tag ")
+     }
+
+
+     third_way.onclick = function(){
+
+console.log("sometime inline element use in that we access from id , class , tag ");
+}
+
+
+//here preference given to bottom last event of same calling fun.
+
+
+     // 4. way  -  eventListener for that use method addEventListener(event , function)
+
+      
+      const fourth_way = document.getElementById("eventlist");
+
+      const fourth_way1 = document.getElementById("eventlist");
+
+              // use call backk function - fun. pass as an argument to another function
+      
+      fourth_way.addEventListener('click' ,  () => {
+
+          alert("new way to call the event");
+      })
+
+
+       // call again but diff. output
+
+       fourth_way.addEventListener('click' , function(){
+
+            alert("we call it again");
+       } )
+
+ </script>
+
+</body>
+</html>

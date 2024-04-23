@@ -1,0 +1,68 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event listener</title>
+</head>
+<body>
+
+     <p>addEventListener() method works</p>
+    
+  <button type="button" id="btn">mouseout it</button>
+
+   <script>
+    // 1. way
+    //    document.getElementById("btn").addEventListener("click" , function(){
+    //      alert("from addEventListener() method");
+    //    })
+
+    // 2. way
+
+    document.getElementById("btn").addEventListener("mouseover" , myf);
+
+    function myf(){
+         
+         alert("hello guys");
+    }
+   </script>
+</body>
+</html> -->
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <h3>add multiple event listener to one element</h3>
+    
+     <button id="mybtn">Try it</button>
+
+     <script>
+
+       const check =  document.getElementById("mybtn");
+       
+        check.addEventListener("click" , myf);
+        check.addEventListener("click" , myf1);
+
+        function myf(){
+
+             alert("first event listener execute");
+        }
+
+        function myf1(){
+
+             alert("after first second event listener execute");
+        }
+     </script>
+</body>
+</html> -->
+
+

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>input event</title>
+</head>
+<body>
+
+
+     <div>
+
+        <label >your name 👉</label>
+
+         <input type="text" id="choose"> <br>
+
+
+         <label >your country 🔎
+
+            <!-- create -->
+
+             <select name="" id="con"  onchange="select()">
+ 
+                 <option value="">Select one</option>
+
+                 <option value="srilanka">srilanka </option>
+                 <option value="india"> india</option>
+                 <option value="nepal"> nepal</option>
+                 <option value="pak">pak</option>
+                  
+             </select>
+         </label>
+
+          <!-- to display output on browser -->
+         <div id="result"></div>
+         
+     </div>
+
+      
+
+     <script>
+
+        const select =() => {
+
+            const choose = document.getElementById("choose").value;
+           const con = document.getElementById("con").value;
+           
+
+           console.log(`${choose} and ${con}`);
+
+   
+  //herewe not used .value bca it is input text so to only get data
+           const res = document.getElementById("result").innerHTML = `${choose} leaves in ${con}`;
+        }
+
+     </script>
+    
+</body>
+</html>

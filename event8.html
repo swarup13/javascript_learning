@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <button type="button" id="but">try it</button>
+
+      <p id="demo"></p>
+    <script>
+ 
+            var x = document.getElementById("but");
+
+            x.addEventListener("click" , fun1);
+            x.addEventListener("mouseover" , fun2);
+            x.addEventListener("mouseout" , fun3);
+
+            function fun1(){
+                 
+                 document.getElementById("demo").innerHTML+= "clicked <br>" ;
+            }
+         
+            function fun2(){
+                 
+                 document.getElementById("demo").innerHTML += "mouse over <br>";
+            }
+         
+            function fun3(){
+                 
+                 document.getElementById("demo").innerHTML += "mouse out <br>";
+            }
+         
+    </script>
+    
+</body>
+</html>

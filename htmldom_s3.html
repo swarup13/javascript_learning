@@ -1,0 +1,26 @@
+
+<!-- find by className -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <p class="intro"> first class</p>
+    <p class="intro">second class</p>
+
+    <p id="d1"></p>
+
+    <script>
+
+       const c = document.getElementsByClassName("intro");
+
+       document.getElementById("d1").innerHTML = "fetch first class :" + c[0].innerHTML;
+    </script>
+    
+</body>
+</html>

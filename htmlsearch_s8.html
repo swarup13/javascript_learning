@@ -1,0 +1,62 @@
+
+<!-- change content -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>change content</title>
+
+     cursor{
+        onclick;
+     }  
+
+</head>
+
+<body>
+     
+     <p></p>
+     <p class="c1">starts para 1</p>
+     <p class="c1"> starts para 2</p>
+     <p class="c1"> starts para 3</p>
+    
+      <p id="change">change content of element</p>
+
+     
+       <button onclick="change_content()">click Me</button>
+ 
+      <script>
+
+
+        // use fat arrow function
+
+        const change_content = () =>{
+
+             
+           // document.getElementById("change").innerHTML = "bac. of   document.getElementById(id) ";
+
+
+          //console.log(document.getElementsByClassName("c1"));
+//when we click on browser console display classes & length of class
+           
+
+     //console.log(document.getElementsByTagName("p"));
+
+            document.querySelector("#change").innerHTML = "change content using queryselector";
+
+            // to change for class
+            // first mathing ele. & change
+
+            document.querySelector(".c1").innerHTML = "only change for first class written"
+
+          console.log(  document.querySelectorAll(".c1"));  // count 3 brow. console
+        }
+
+           
+          
+
+      </script>
+</body>
+</html>

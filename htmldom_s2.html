@@ -1,0 +1,36 @@
+
+
+<!-- using tag name find tag inside tag -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div id="main">
+
+    <p>my fist para</p>
+    <p>my second para</p>
+
+    </div>
+
+    <p id="d"></p>
+
+    <script>
+
+          const a = document.getElementById("main");
+
+          const b = a.getElementsByTagName("p");
+
+
+          document.getElementById("d").innerHTML = "first para :" + b[0].innerHTML;
+
+    </script>
+    
+</body>
+</html>

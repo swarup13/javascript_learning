@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mouse event</title>
+
+    <style>
+
+
+    </style>
+</head>
+<body>
+
+     <!-- onmouseup  and onmousedown event -->
+    
+  
+      <p id="dummy"  onmouseup="up()" onmousedown="down()">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fuga recusandae, provident saepe illo quasi, incidunt deserunt explicabo fugiat adipisci dolores eos aliquam mollitia, itaque vero quas ratione. Tempora, eaque optio?</p>
+
+       
+    <!-- onmouseenter and onmouseleave -->
+
+
+   
+      <h1 id="d1" onmouseenter="enter()" onmouseleave="leave()">turn mouse into box</h1>
+
+      <script>
+ 
+             
+
+            function up(){
+
+                 document.getElementById("dummy").style.color = "green"; 
+            }
+
+            function down(){
+
+                document.getElementById("dummy").style.color = "orange";
+            }
+
+            function enter(){
+
+                 document.getElementById("d1").style.color = "purple";
+            }
+
+            function leave(){
+
+document.getElementById("d1").style.color = "pink";
+}
+      </script>
+</body>
+</html>

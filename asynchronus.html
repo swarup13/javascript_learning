@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>asynchronus in js</title>
+</head>
+<body>
+
+    <p>function running parallel to another function is asynchronus </p>
+    <p>with asynchronus js program starts long running task & continue running another task</p>
+    <p id="demo"></p>
+
+    <script>
+
+          setTimeout(myfun , 3000);
+
+
+          function myfun(){
+             document.getElementById("demo").innerHTML = "i love javaScript";
+          }
+
+
+     // here myfun is used as callback fun which passed as argument to setTimeout fun     
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>clearTimeout()</title>
+</head>
+<body>
+
+
+    <p>to use clearTimeout must have reference of setTimeout</p>
+    <p>clearTimeout is used to stop first execution</p>
+    <p>you must clickk stop button before time</p>
+
+     <button onclick="v1 = setTimeout(myfun , 3000)">Try it</button>
+
+
+      <button onclick="clearTimeout(v1)">Stop it before time</button>
+
+
+      <script>
+ 
+          function myfun(){
+
+            alert("hello");
+          }
+
+      </script>
+</body>
+</html>

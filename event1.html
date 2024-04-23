@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inline event</title>
+</head>
+<body>
+    
+        <h1>use onclick attribute</h1>
+       
+      <h1 onclick="this.innerHTML = 'content change '">click on text</h1>
+     
+   
+   <!-- using function call in inline element -->
+       <h2 onclick="f1(this)">click on submit</h2>
+
+
+       <!-- to display date use onclick event  -->
+
+
+        <p id="demo"></p>
+       <button onclick="display_date()">to check Date</button>
+
+       
+
+       <!-- 4. assign event to html dom -->
+
+         <p id="check"></p>
+        <button id="mybtn">Try it</button>
+
+      <script>
+ 
+             function f1(id){
+
+                 id.innerHTML = "xyz";
+             }
+
+
+             const display_date = () => {
+
+                 document.getElementById("demo").innerHTML = Date();
+
+             }
+
+             document.getElementById("mybtn").onclick = display_date;
+
+      </script>
+</body>
+</html>

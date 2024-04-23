@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>clipboard event</title>
+</head>
+<body>
+
+    <!-- 1. oncopy event - copy the text of an element -->
+
+<!-- <input type="text" oncopy="copyText()" value="vs code"> -->
+      
+    <input type="text" oncut="cutText()" value="vs code">
+     <p  id="copy"></p>
+    <script>
+ 
+            //  function copyText(){
+
+            //       document.getElementById("copy").innerHTML = "text copied"
+            //  }
+
+            function cutText(){
+
+document.getElementById("copy").innerHTML = "text cuted"
+}
+
+
+    </script>
+    
+</body>
+</html>

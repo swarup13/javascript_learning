@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event propagation</title>
+</head>
+<body>
+
+    <div id="parentId">from parent div
+     
+                
+        <div id="childId">from child div</div>
+    </div>
+
+
+    <script>
+
+       const parent = document.getElementById("parentId");
+       
+       const child = document.getElementById("childId");
+
+       // write method
+
+       let parentMethod = () =>{
+
+          alert('parent div call');
+        //   event.stopPropagation();
+       }
+
+
+       let childMethod = () =>{
+
+     alert('child div call');
+
+    // event.stopPropagation();     
+}
+
+
+// 3 arg. true will decide event propagation which event to fire first
+
+// true - means event capturing
+
+// false - means event bubbling   bydefalut it is false
+
+   parent.addEventListener('click' , parentMethod ,true);
+   child.addEventListener('click' , childMethod);
+
+    </script>
+    
+</body>
+</html>

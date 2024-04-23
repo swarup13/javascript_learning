@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>time based event</title>
+</head>
+<body>
+
+
+    <div>
+  
+         <p id="name">Want to see the GOAT of football ?</p>
+
+         <button id="see">click Me !</button>
+    </div>
+
+
+    <script>
+
+        // get both the ids
+
+         const name = document.getElementById("name");
+
+         const see = document.getElementById("see");
+         
+
+         //when it comes to function
+         const showName = () =>{
+
+
+          name.innerHTML = "loading ---- 🔃"
+
+  // use setTimeout(function , millisecond)  use annonymous function        
+              setTimeout(() =>{
+
+                   name.innerHTML = "CR7";
+              } , 2000)
+         };
+      
+        
+        // for click use eventListener    (event , function)
+         see.addEventListener('click' , showName);
+
+    </script>
+    
+</body>
+</html>

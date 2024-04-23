@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>setInterval</title>
+</head>
+<body>
+    
+    <p>count down</p>
+
+    <button id="btn">Click start count down !</button>
+
+    <button id="btn1">stop</button>
+    <script>
+    
+            const stopNumber = document.querySelector('p');
+
+            const btn = document.querySelector("#btn");
+
+            const btn1 = document.querySelector("#btn1");
+
+
+             let num = 10 ;
+              let timeref;
+
+     const start  = () =>{
+
+         timeref =  setInterval(() =>{
+
+              stopNumber.innerHTML = `${num}`;
+              num--;
+           } , 1000);
+
+
+     }
+      
+      
+
+     
+
+            btn.addEventListener('click' , start);
+
+            btn1.addEventListener('click' , () =>{
+                
+                  clearInterval(timeref);
+            })
+
+
+    </script>
+
+
+
+</body>
+</html>

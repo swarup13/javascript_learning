@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>what js do</title>
+</head>
+<body>
+
+
+    <h1>what js can do</h1>
+
+    <p id="demo">javaScript can change html content to js content</p>
+
+    <button type="button" onclick='document.getElementById("demo").innerHTML = "javaScript content is there !"'> CLICK HERE</button><hr>
+
+
+    <!-- in jS we can change html attribute value -->
+
+    <img id="myImage" src="./images/bulb.jpg"  alt="bulb image" width="400px"><br>
+    
+   <!-- inside same folder copy relative path also -->
+    <!-- <img src="door.jpg" alt="door"> -->
+
+    <button onclick="document.getElementById('myImage').src='/images/light_bulb.png'">Turn on the Light</button>
+
+    <button onclick="document.getElementById('myImage').src='/images/bulb.jpg'">Turn off the Light</button>
+</body>
+</html>

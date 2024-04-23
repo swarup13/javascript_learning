@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>keyboard event</title>
+</head>
+<body>
+
+    <!-- onkey event -->
+ <h2>function is triggerd when you press key</h2>   
+<input type="text" onkeypress="press()"  onkeydown="down()" onkeyup="up()">
+<p id="key"></p>
+
+
+<script>
+ 
+// use string literal to change content/display content
+// fat arrow fun.
+    // const press = () => {
+
+    //      document.getElementById("key").innerHTML = `you press ${event.key} and its code is ${event.code}`;
+
+    // }
+
+
+    // to key down 
+
+
+    const down = () => {
+
+         document.getElementById("key").innerHTML = `key is down`;
+    }
+
+    const up = () => {
+
+document.getElementById("key").innerHTML = `key is up`;
+}
+
+</script>
+</body>
+</html>

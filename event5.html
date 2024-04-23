@@ -1,0 +1,73 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+      <div onmousedown="mdown(this)"
+           onmouseup="mup(this)"
+           style="background-color: brown;
+                   height: 100px;
+                   width:100px;
+                   padding: 10%;">Click Me</div>
+    
+
+       <script>
+
+        function mdown(obj){
+
+             obj.style.backgroundColor = "purple";
+
+             obj.innerHTML = "relese me !"
+        }
+
+        function mup(obj){
+
+            obj.style.backgroundColor = "brown";
+
+            obj.innerHTML = "Click me"
+        }
+
+        
+       </script>
+</body>
+</html> -->
+
+
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>muse event</title>
+ </head>
+ <body>
+
+
+      <img id="myimg"  onmouseup="up()" 
+            onmousedown="down()"
+             src="./photo_js/lightoff.jpg" 
+             alt="bulb image">
+     
+   <h2 style="color: blueviolet;">get mouse over the bulb</h2>
+
+   <script>
+ 
+        function up(){
+ 
+           document.getElementById("myimg").src = "./photo_js/lighton.png"
+           
+        }
+
+        function down(){
+
+             document.getElementById("myimg").src ="./photo_js/lightoff.jpg"
+        }
+
+   </script>
+ </body>
+ </html>

@@ -1,0 +1,32 @@
+
+
+<!-- find by tag name -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tag Name</title>
+</head>
+<body>
+
+    <p>from pune</p>
+
+    <p>from karad</p>
+
+    <p>from Satara</p>
+
+    <p id="de"></p>
+
+
+    <script>
+ 
+      const element =  document.getElementsByTagName("p");
+
+       document.getElementById("de").innerHTML = 'your lacation is ' + element[1].innerHTML;
+
+    </script>
+    
+</body>
+</html>
