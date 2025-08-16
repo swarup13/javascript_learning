@@ -7,7 +7,7 @@
 
 // Object()  can be called with or without new keyword. Both create a new object.
 
-
+ 
 
 // ways to create Objects
 
@@ -21,26 +21,26 @@
 
 
 // new will create object to car
-let car = new vehicle('brezza' , 'Suzuki' , '850 cc');  // value initalize
+// let car = new vehicle('brezza' , 'Suzuki' , '850 cc');  // value initalize
 
 
-function vehicle(name , maker , engine){   // pass argument
+// function vehicle(name , maker , engine){   // pass argument
 
-      this.name = name ;
+//       this.name = name ;
 
-      this. maker = maker ;
+//       this. maker = maker ;
 
-      this. engine = engine;
-}
+//       this. engine = engine;
+// }
 
 
 
 //  call
 // we access properties with help of obj_name.variable_name
 
-console.log("car name =" + car.name);
-console.log("car maker =" + car.maker);
-console.log("car engine capacity =" + car.engine);
+// console.log("car name =" + car.name);
+// console.log("car maker =" + car.maker);
+// console.log("car engine capacity =" + car.engine);
 
 
 
@@ -61,18 +61,19 @@ console.log("car engine capacity =" + car.engine);
 
   // to call or access
 
-
+//with help of . operator
   console.log(pen.name);
   console.log(pen.company);
-  console.log(pen['price']);  //2nd way to call
+//2nd way - use [] bracket    
+  console.log(pen['price']);  
 
 // we can add properties   data
 
 pen.color = "blue";
 
-console.log(pen);
+//console.log(pen);
 
-
+console.log("=============================");
 //also we add methods while creation of object or added later
 
 
@@ -86,13 +87,13 @@ let pen1 = {
 
     write : function(){
 
-         console.log("we can write ");
+         console.log("we can write function inside object ");
 
     }
 };
 
 
-pen1.write();   // call method
+//pen1.write();   // call method
 
 
 // add method 
@@ -103,7 +104,7 @@ pen1.change = function(){
 }
 
 
-pen1.change();
+//pen1.change();
 
 
 
@@ -132,9 +133,9 @@ let work = {
 let dowork = Object.create(work);
 
   // access
-   console.log(dowork.name);
-   console.log(dowork.type);
-   console.log( dowork.designation);
+//    console.log(dowork.name);
+//    console.log(dowork.type);
+//    console.log( dowork.designation);
     
     
    
@@ -160,8 +161,43 @@ let dowork = Object.create(work);
     
         let eat = new food( 'sandwitch' , 40 , 'veg');
 
-        console.log(eat.name);
-        console.log(eat.type);
-        console.log(eat.price);
+     //    console.log(eat.name);
+     //    console.log(eat.type);
+     //    console.log(eat.price);
 
 
+
+
+     //inside object we can pass
+
+
+
+     var obj = {
+
+           "fLearn" : "html" ,
+
+           "price" : 3500 ,
+
+           "mode" : "online" ,
+
+
+           obj2 :{
+
+                "sLearn" : "css" ,
+                "price" : 2500 ,
+
+                "mode" : "online" , 
+
+                 loc : ['pune' , 'banglore' , 'hydrabad']
+
+
+
+
+           }
+     }
+
+     console.log(obj);
+
+     console.log('price of html is',obj.price);
+
+     console.log('to access an array' , obj.obj2.l[1]);

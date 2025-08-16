@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .cart-item {
+            margin-bottom: 10px;
+        }
+        #totalPrice {
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Your Shopping Cart</h1>
+
+    <div class="cart-item">
+        <span>Item 1 (Price: $10)</span>
+        <input type="number" id="item1" value="1" min="1">
+    </div>
+
+    <div class="cart-item">
+        <span>Item 2 (Price: $15)</span>
+        <input type="number" id="item2" value="1" min="1">
+    </div>
+
+    <div class="cart-item">
+        <span>Item 3 (Price: $5)</span>
+        <input type="number" id="item3" value="1" min="1">
+    </div>
+
+    <button id="calculateButton">Calculate Total</button>
+
+    <div id="totalPrice">Total Price: $0</div>
+
+    <script>
+        // Define the prices of the items
+        const prices = [10, 15, 5];
+
+        // Arrow function to calculate the total price
+        const calculateTotalPrice = () => {
+            // Get the quantities from the input fields
+            const quantities = [
+                parseInt(document.getElementById('item1').value),
+                parseInt(document.getElementById('item2').value),
+                parseInt(document.getElementById('item3').value)
+            ];
+
+            // Calculate the total price
+            let totalPrice = 0;
+            quantities.forEach((quantity, index) => {
+                totalPrice += quantity * prices[index];
+            });
+
+            // Display the total price in the HTML
+            document.getElementById('totalPrice').textContent = `Total Price: $${totalPrice}`;
+        };
+
+        // Add event listener to the button to trigger the calculation
+        document.getElementById('calculateButton').addEventListener('click', calculateTotalPrice);
+    </script>
+
+</body>
+</html>

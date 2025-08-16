@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>for in loop</title>
+</head>
+<body>
+
+    <p id="b1"></p>
+
+     <script>
+         
+         //over objects iterate
+
+         const obj = {
+
+             fname : "lala",
+             lastname : "thalpati",
+             age : 19
+         };
+
+         let txt = "";
+
+         for(let z in obj){
+
+             txt += obj[z] + " ";
+         }
+
+         document.getElementById('b1').innerText = txt;
+         
+     </script>
+    
+</body>
+</html>

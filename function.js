@@ -12,6 +12,14 @@
 // console.log(function_name(1 ,2));  function call
 
 
+function add(a ,b){
+
+      console.log("Addition is"+ a+b);
+}
+
+add(1,2);
+
+
 // How to declare function
 
 // 1.  function declaration
@@ -29,13 +37,13 @@ function function1(n1 , n2){   // fun. parameter
 
    // function call
 
-console.log(sum);  // 8
+//console.log(sum);  // 8
 
 //console.log(function1(2, 4)); or directly call in print stmt.
 // fun.arguments - are actual value passed to function
 
 
-// 2. function expression  or Annonymous fun. expression
+// 2. function expression  or Annonymous fun. 
 
 // i.e without write function name store it in variable directly 
 
@@ -44,12 +52,14 @@ console.log(sum);  // 8
 //console.log(multiplication(6 , 3)); fun. expression not support hoisting
 let multiplication= function (a , b){
 
-      return a * b;
+       // console.log(a * b);
+      //return a * b;
 }
 
 // the function call it with variable name
 
-console.log(multiplication(6 , 3));
+   // multiplication(2,2);    //for log stmt directly call
+//console.log(multiplication(6 , 3));  // for return stmt
 
 
 // 3. nested function
@@ -78,7 +88,7 @@ console.log(multiplication(6 , 3));
 
 // we only call outside function outside of block
 let res = addsquare(2 , 3);
-console.log("sum of squares ="+  res);
+//console.log("sum of squares ="+  res);
 
 
 //advanced concept of function
@@ -105,7 +115,7 @@ console.log("sum of squares ="+  res);
       }
 
 
-      console.log("subtraction is =" +subtraction(5 , 2));     //function call
+   //   console.log("subtraction is =" +subtraction(5 , 2));     //function call
 
       //other way
 
@@ -113,7 +123,7 @@ console.log("sum of squares ="+  res);
       let mul = (d1 , d2) => d1 * d2;           // for single expression here not use return stmt.
                                               // multiple stmt. {stmts.}
       
-      console.log(mul(2, 9));
+  //    console.log(mul(2, 9));
 
 
       //  callback function
@@ -136,7 +146,7 @@ console.log("sum of squares ="+  res);
             return n1 + n2 ;
       })
 
-      console.log("Additiom ="+" " +res1);
+    //  console.log("Additiom ="+" " +res1);
 
         
       //2nd way  arrow function - directly write expression
@@ -147,7 +157,7 @@ console.log("sum of squares ="+  res);
       let divResult = calculation(9 ,3 ,division); // fun. only pass not call division(9, 3)
 
 
-      console.log(divResult);
+    //  console.log(divResult);
 
 
    

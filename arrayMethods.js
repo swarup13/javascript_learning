@@ -12,7 +12,7 @@ let city = ['pune' , "kolhapur" ,"karad" , "satara" , 'karad' , 'pune'];
 
 
 
-  // console.log(city.indexOf("kolhapur")); //1
+  console.log(city.indexOf("kolhapur")); //1
 
   // console.log(city.indexOf("pune"));     // 0
 

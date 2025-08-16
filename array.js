@@ -1,85 +1,85 @@
 
-// whem we want to store multiple data in a single vnamesiable then go for array
+// whem we want to store multiple data in a single variable then go for array
 
 // in js array concept we can store diffrent type of data (hetrogenious data)
 
-let cars = ['bmw' , 'mahindra' , 'suzukki'];
+// let cars = ['bmw' , 'mahindra' , 'suzukki'];
 
-//console.log(cars);
+// //console.log(cars);
 
- // to access with help of index
+//  // to access with help of index
 
-//console.log(cars[1]);  // mahindra
-
-
-// way to create array
-
- let ar = new Array;  // optional  Array is an class in jS
-
- ar = [1,'w',3]
-
-// console.log(ar);
+// //console.log(cars[1]);  // mahindra
 
 
- // to check length of array
+// // way to create array
 
-// console.log(ar.length); // 3
+//  let ar = new Array;  // optional  Array is an class in jS
 
- // to find how no. index of array
+//  ar = [1,'w',3]
 
- //console.log(ar.length -1);  // index = 2
-
-
+// // console.log(ar);
 
 
- // using for loop traverse 
+//  // to check length of array
 
-   let names = ['namo' , 'jj' , 'lala', 'deva' , 'mahesh' ]
+// // console.log(ar.length); // 3
 
-    for(let i = 0 ; i< names.length ; i++){
+//  // to find how no. index of array
 
-       //  console.log(names[i]);
-    }
+//  //console.log(ar.length -1);  // index = 2
+
+
+
+
+//  // using for loop traverse 
+
+//    let names = ['namo' , 'jj' , 'lala', 'deva' , 'mahesh' ]
+
+//     for(let i = 0 ; i< names.length ; i++){
+
+//        //  console.log(names[i]);
+//     }
    
 
-    //es6 ->  using for in loop & for of loop
+//     //es6 ->  using for in loop & for of loop
 
-// for in loop used to looping properties of an object
-     for(let ele in names){
+// // for in loop used to looping properties of an object
+//      for(let ele in names){
 
-        //  console.log(names[ele]);
-     }
-
-
-
-// for of loop used to looping value of iterable element/object
-     for(let ele1 of names){
-
-        // console.log(ele1);
-     }
+//         //  console.log(names[ele]);
+//      }
 
 
 
- console.log("------------------");
-     // foreach loop 
-     // is method in array which calls function for each element in array
+// // for of loop used to looping value of iterable element/object
+//      for(let ele1 of names){
+
+//         // console.log(ele1);
+//      }
 
 
 
-     names.forEach(function(ele){  // we create annonymous function
+//  console.log("------------------");
+//      // foreach loop 
+//      // is method in array which calls function for each element in array
 
-     //    console.log(ele);
-     });
 
 
-     //  console.log("----------------");
-      //use arrow function in for each
+//      names.forEach(function(ele){  // we create annonymous function
 
-//forEach(value , index , array) accept 3 param. last 2 optional
-      names.forEach((ele1 , index , array)  =>{
+//      //    console.log(ele);
+//      });
 
-        //  console.log(ele1 + " : " + index + "  :" + array);
-      })
+
+//      //  console.log("----------------");
+//       //use arrow function in for each
+
+// //forEach(value , index , array) accept 3 param. last 2 optional
+//       names.forEach((ele1 , index , array)  =>{
+
+//         //  console.log(ele1 + " : " + index + "  :" + array);
+//       })
 
 
 
@@ -108,7 +108,7 @@ let cars = ['bmw' , 'mahindra' , 'suzukki'];
 
        v.push("kbc");
 
-      // console.log(v);
+     //  console.log(v);
 
 
        v.unshift("aaa");
@@ -122,31 +122,31 @@ let cars = ['bmw' , 'mahindra' , 'suzukki'];
 
        // ii -   shift()  remove first ele. and give array
 
-       // iii -  splice(startindex , endindex , string)
+       // iii -  slice(startindex , endindex , string)
 
      
 
-     v.pop();
+    // v.pop();
 
     // console.log(v);  // remove last ele. & return array
 
-     v.shift();
+    // v.shift();
 
     // console.log(v);
 
  
        
-      // slice method
+      // splice method
 
        
        let s = ["amar" , "tushar" , "mahesh"];
 
 
-       // to remove ele. using splice
+       // to remove ele. using slice
 
        
-       let s1 = s.slice(1,2);
-       console.log(s1);
+       let s1 = s.splice(1,2);
+      // console.log(s1);
       
 
 
@@ -158,7 +158,7 @@ let cars = ['bmw' , 'mahindra' , 'suzukki'];
 
 //  console.log(v);
 
-   v.push("kkr");
+ //  v.push("kkr");
 
  //   console.log(v);
 
@@ -180,4 +180,20 @@ let cars = ['bmw' , 'mahindra' , 'suzukki'];
 
  // 5. check typeof array
  
- //console.log(typeof v);  //object
+ console.log(typeof v);  //object
+
+
+
+ //create square of given array
+
+  var arr  = [2,3,4,5,6] ;
+
+  var square =[];
+
+  for(var i =0 ; i < arr.length ; i++){
+
+        square.push(arr[i] * arr[i]);
+  }
+
+  console.log(square);
+

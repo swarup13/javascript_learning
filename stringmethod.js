@@ -247,12 +247,12 @@ let pe = p.padEnd(3, "#");
 
  // to replaceAll("v1" , "new v1")
 
- let ra = "i like cats and Cats are quete";
+ let ra = "i like cats and Cats are good";
 
  //use re. expr.  /g
 
-  ra = ra.replaceAll(/cats/g , "girls");
-  ra = ra.replaceAll(/Cats/g , "girls");
+  ra = ra.replaceAll(/cats/g , "food");
+//   ra = ra.replaceAll(/Cats/g , "girls");
 
   console.log(ra);
 

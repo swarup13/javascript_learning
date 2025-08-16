@@ -4,18 +4,18 @@
 // resolve, reject are the fun. handler
 
 
-// let promise = new Promise((resolve , reject) =>{
+ let promise = new Promise((resolve , reject) =>{
 
-//     console.log("new promise created");
+     console.log("new promise created");
 
 //     // to fulfil promise
 // //check on browser console
-//    // resolve(1);  // functionautomatically created by js
+ resolve(1);  // functionautomatically created by js
 
 //    // to rejected   promise
 
-//    reject("error in promise");
-// })
+    reject("error in promise");
+ })
 
 
 
@@ -142,35 +142,35 @@ let getPromise = () =>{
 
 // Another way of chaining
 
-function getData(id){
+// function getData(id){
 
-    return new Promise((resolve , reject) =>{
+//     return new Promise((resolve , reject) =>{
 
   
-         setTimeout(()=>{
+//          setTimeout(()=>{
   
-             console.log("data" , id);
+//              console.log("data" , id);
 
-             resolve("success with ok");
+//              resolve("success with ok");
              
-         } , 2000);
+//          } , 2000);
          
-    })
-}
+//     })
+// }
 
 
-getData(1).then((res) =>{    // if this success
+// getData(1).then((res) =>{    // if this success
 
-    return getData(2);  // then return next data
-                                   // then call second
-}).then((res) =>{
+//     return getData(2);  // then return next data
+//                                    // then call second
+// }).then((res) =>{
 
-     return getData(3);
+//      return getData(3);
 
-}).then((res) =>{
+// }).then((res) =>{
 
-      console.log("final result :  ", res);
-})
+//       console.log("final result :  ", res);
+// })
 
 
 //output 
